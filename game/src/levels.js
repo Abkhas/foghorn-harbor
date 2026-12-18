@@ -22,7 +22,7 @@ export function makeNight(index) {
       thinkX: 0, thinkY: 0, slipped: 0, name: ["VERA","MOSS","LOTTA","PIKE","JUNO","BRAM","SABLE","OTTO"][(index + i) % 8] });
   }
   return { index, harbour: HARBOURS[harbour], night: night + 1, crates, coins, wardens,
-    start: { x: 92, y: 520 }, boat: { x: 862, y: 128 }, rope: { x: 512, y: 300 },
+    start: { x: 92, y: 520 }, boat: { x: 862, y: 152 }, rope: { x: 512, y: 300 },
     par: 46 + harbour * 2, seed: 7919 + index * 104729 };
 }
 export function surfaceAt(x, y) {
