@@ -59,9 +59,10 @@ function drawCones(ctx, s) {
   for (const w of s.level.wardens) {
     const g = ctx.createRadialGradient(w.x, w.y, 8, w.x, w.y, w.cls.cone);
     const hot = w.belief > 0.6;
-    g.addColorStop(0, hot ? "rgba(255,80,60,.55)" : "rgba(255,196,80,.42)"); g.addColorStop(1, "rgba(255,196,80,0)");
+    g.addColorStop(0, hot ? "rgba(255,60,40,.75)" : "rgba(255,170,40,.62)"); g.addColorStop(1, "rgba(255,140,40,.18)");
     ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(w.x, w.y);
     ctx.arc(w.x, w.y, w.cls.cone, w.angle - 0.62, w.angle + 0.62); ctx.closePath(); ctx.fill();
+    ctx.strokeStyle = hot ? "rgba(255,60,40,.9)" : "rgba(255,150,30,.85)"; ctx.lineWidth = 2.5; ctx.stroke();
   }
 }
 function drawRings(ctx, s) {
