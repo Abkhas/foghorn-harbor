@@ -1,0 +1,6 @@
+[
+  { "name": "1-cover.jpg", "query": "?shot=cover&night=3" },
+  { "name": "2-silence.jpg", "query": "?shot=silence&night=3" },
+  { "name": "3-atlas.jpg", "query": "?shot=codex&night=3" },
+  { "name": "4-exit.jpg", "query": "?shot=exit&night=3" }
+]
